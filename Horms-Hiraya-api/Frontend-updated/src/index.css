@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream text-ink font-body antialiased;
+  }
+
+  h1, h2, h3, h4 {
+    @apply font-display text-burgundy;
+  }
+
+  ::selection {
+    @apply bg-rose/60 text-burgundy;
+  }
+
+  *:focus-visible {
+    outline: 2px solid #4B1D3F;
+    outline-offset: 3px;
+  }
+}
+
+@layer components {
+  .container-hiraya {
+    @apply max-w-7xl mx-auto px-5 sm:px-8 lg:px-12;
+  }
+
+  .eyebrow {
+    @apply font-body text-xs tracking-[0.25em] uppercase text-burgundy/70 font-semibold;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-burgundy text-nude font-body text-sm font-semibold tracking-wide px-7 py-3 transition-colors duration-300 hover:bg-ink disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-transparent border border-burgundy text-burgundy font-body text-sm font-semibold tracking-wide px-7 py-3 transition-colors duration-300 hover:bg-burgundy hover:text-nude disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 font-body text-sm font-semibold tracking-wide text-burgundy underline underline-offset-4 decoration-rose hover:text-ink transition-colors;
+  }
+
+  .input-field {
+    @apply w-full rounded-lg border border-burgundy/25 bg-white/70 px-4 py-3 font-body text-sm text-ink placeholder:text-ink/40 focus:border-burgundy focus:ring-1 focus:ring-burgundy outline-none transition;
+  }
+
+  .card-surface {
+    @apply bg-white rounded-xl2 shadow-soft border border-burgundy/10;
+  }
+
+  .section-heading {
+    @apply font-display font-semibold text-burgundy text-4xl md:text-5xl;
+  }
+
+  .divider-gold {
+    @apply h-px w-full bg-gradient-to-r from-transparent via-rose to-transparent;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
